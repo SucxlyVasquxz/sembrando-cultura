@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { culturalData } from '../data/culturalData';
+import CulturalImage from './CulturalImage';
 
 export default function ManifestoSection() {
   const [copied, setCopied] = useState(false);

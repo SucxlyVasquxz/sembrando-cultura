@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ecfdf5"/>
+      <stop offset="100%" style="stop-color:#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="500" fill="url(#bg)"/>
+  <!-- School building -->
+  <rect x="250" y="200" width="400" height="260" rx="8" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+  <!-- Roof -->
+  <polygon points="230,200 450,80 670,200" fill="#059669"/>
+  <!-- Flag on top -->
+  <line x1="450" y1="80" x2="450" y2="30" stroke="#78350f" stroke-width="4"/>
+  <rect x="450" y="30" width="50" height="30" rx="3" fill="#f59e0b"/>
+  <!-- Windows -->
+  <rect x="290" y="240" width="60" height="60" rx="5" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="420" y="240" width="60" height="60" rx="5" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="550" y="240" width="60" height="60" rx="5" fill="#bfdbfe" stroke="#93c5fd" stroke-width="2"/>
+  <!-- Window cross bars -->
+  <line x1="320" y1="240" x2="320" y2="300" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="290" y1="270" x2="350" y2="270" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="450" y1="240" x2="450" y2="300" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="420" y1="270" x2="480" y2="270" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="580" y1="240" x2="580" y2="300" stroke="#93c5fd" stroke-width="1"/>
+  <line x1="550" y1="270" x2="610" y2="270" stroke="#93c5fd" stroke-width="1"/>
+  <!-- Door -->
+  <rect x="405" y="360" width="90" height="100" rx="8" fill="#78350f"/>
+  <circle cx="490" cy="410" r="5" fill="#f59e0b"/>
+  <!-- Path to school -->
+  <path d="M0 460 Q450 440 900 460" stroke="#d97706" stroke-width="20" fill="none" opacity="0.3"/>
+  <!-- Sign -->
+  <rect x="320" y="155" width="260" height="40" rx="8" fill="#059669"/>
+  <text x="450" y="181" font-family="Arial,sans-serif" font-size="17" fill="white" text-anchor="middle" font-weight="bold">ESCUELA INTERCULTURAL</text>
+  <!-- Student figure 1 -->
+  <circle cx="120" cy="360" r="28" fill="#f97316"/>
+  <rect x="104" y="388" width="32" height="50" rx="6" fill="#2563eb"/>
+  <!-- Book held by student 1 -->
+  <rect x="80" y="390" width="24" height="30" rx="3" fill="#f59e0b"/>
+  <!-- Student figure 2 -->
+  <circle cx="780" cy="355" r="28" fill="#c084fc"/>
+  <rect x="764" y="383" width="32" height="50" rx="6" fill="#dc2626"/>
+  <!-- Path arrows leading to school -->
+  <path d="M148 380 L240 380" stroke="#059669" stroke-width="3" fill="none" stroke-dasharray="6,4"/>
+  <line x1="220" y1="368" x2="240" y2="380" stroke="#059669" stroke-width="3"/>
+  <line x1="220" y1="392" x2="240" y2="380" stroke="#059669" stroke-width="3"/>
+  <!-- Cultural elements floating -->
+  <text x="100" y="200" font-family="Arial,sans-serif" font-size="30">🌽</text>
+  <text x="740" y="200" font-family="Arial,sans-serif" font-size="30">🎨</text>
+  <text x="60" y="280" font-family="Arial,sans-serif" font-size="25">📚</text>
+  <text x="800" y="280" font-family="Arial,sans-serif" font-size="25">🎵</text>
+  <!-- Bottom label -->
+  <text x="450" y="470" font-family="Georgia,serif" font-size="17" fill="#065f46" text-anchor="middle" font-style="italic">La escuela como espacio de encuentro y valoración cultural</text>
+</svg>

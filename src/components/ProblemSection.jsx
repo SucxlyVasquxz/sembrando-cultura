@@ -14,8 +14,8 @@ export default function ProblemSection() {
         <span className="section-kicker">Diagnóstico Escolar</span>
         <h2 className="section-title">¿Por qué estamos perdiendo nuestra identidad cultural?</h2>
         <p className="section-subtitle">
-          La pérdida de identidad no ocurre de la noche a la mañana. Es un proceso silencioso 
-          alimentado por presiones sociales, vergüenza lingüística, burlas cotidianas y currículos 
+          La pérdida de identidad no ocurre de la noche a la mañana. Es un proceso silencioso
+          alimentado por presiones sociales, vergüenza lingüística, burlas cotidianas y currículos
           desconectados de la realidad comunitaria.
         </p>
       </div>
@@ -32,16 +32,16 @@ export default function ProblemSection() {
             >
               <div className="cause-nav-icon">
                 {cause.icon === 'speech' && (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
                 )}
                 {cause.icon === 'globe' && (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
                 )}
                 {cause.icon === 'people' && (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>
                 )}
                 {cause.icon === 'book' && (
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" /></svg>
                 )}
               </div>
               <div className="cause-nav-text">
@@ -68,7 +68,7 @@ export default function ProblemSection() {
           )}
 
           <p className="cause-full-desc">{activeCauseData.fullDesc}</p>
-          
+
           <div className="cause-callout cause-impact">
             <span className="callout-tag alert">Impacto en la Persona:</span>
             <p>{activeCauseData.impacto}</p>
@@ -99,7 +99,7 @@ export default function ProblemSection() {
       <div className="myths-wrapper">
         <h3 className="sub-heading">Mitos vs. Realidades sobre la Identidad Cultural</h3>
         <p className="myths-intro">
-          Para transformar nuestra escuela, primero debemos derribar las falsas creencias 
+          Para transformar nuestra escuela, primero debemos derribar las falsas creencias
           que hacen que muchos alumnos y profesores desvaloricen lo local:
         </p>
 
@@ -108,8 +108,8 @@ export default function ProblemSection() {
             const isOpen = openMyth === index;
             return (
               <div key={index} className={`myth-card ${isOpen ? 'open' : ''}`}>
-                <button 
-                  type="button" 
+                <button
+                  type="button"
                   className="myth-header"
                   onClick={() => setOpenMyth(isOpen ? -1 : index)}
                 >

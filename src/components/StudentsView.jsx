@@ -35,7 +35,7 @@ export default function StudentsView() {
     <section id="alumnos" className="section-container role-section student-theme">
       <div className="section-header">
         <div className="role-pill student-pill">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 14l9-5-9-5-9 5 9 5z" /><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" /></svg>
           Zona de Concientización Estudiantil
         </div>
         <h2 className="section-title">¡Tu origen no es un límite, es tu mayor superpoder!</h2>
@@ -89,14 +89,14 @@ export default function StudentsView() {
           {challenges.map((c) => {
             const isDone = !!completedChallenges[c.id];
             return (
-              <div 
-                key={c.id} 
+              <div
+                key={c.id}
                 className={`challenge-item ${isDone ? 'completed' : ''}`}
                 onClick={() => toggleChallenge(c.id)}
               >
                 <div className="checkbox-visual">
                   {isDone ? (
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><polyline points="20 6 9 17 4 12" /></svg>
                   ) : null}
                 </div>
                 <div className="challenge-content">
@@ -128,8 +128,8 @@ export default function StudentsView() {
 
             return (
               <div key={idx} className={`question-card ${isOpen ? 'active' : ''}`}>
-                <button 
-                  type="button" 
+                <button
+                  type="button"
                   className="question-trigger"
                   onClick={() => setActiveQuestion(isOpen ? null : idx)}
                 >

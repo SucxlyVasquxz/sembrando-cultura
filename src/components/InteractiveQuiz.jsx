@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { culturalData } from '../data/culturalData';
+import CulturalImage from './CulturalImage';
 
-export default function InteractiveQuiz() {
+export default function InteractiveQuiz({ navigateTo }) {
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [answers, setAnswers] = useState({});
   const [showResult, setShowResult] = useState(false);
@@ -171,9 +172,13 @@ export default function InteractiveQuiz() {
                     <button type="button" className="btn btn-outline" onClick={resetQuiz}>
                       Repetir el Test
                     </button>
-                    <a href="#muro" className="btn btn-primary">
+                    <button
+                      type="button"
+                      className="btn btn-primary"
+                      onClick={() => navigateTo && navigateTo('muro')}
+                    >
                       Sembrar mi Compromiso en el Muro
-                    </a>
+                    </button>
                   </div>
                 </>
               );

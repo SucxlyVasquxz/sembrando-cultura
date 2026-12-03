@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#065f46"/>
+      <stop offset="50%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="350" fill="url(#bg)"/>
+  <!-- Decorative pattern top -->
+  <path d="M0 0 Q300 60 600 30 Q900 0 1200 50 L1200 0 Z" fill="rgba(255,255,255,0.08)"/>
+  <!-- Community of diverse students -->
+  <!-- Row of students (left side) -->
+  <circle cx="120" cy="195" r="28" fill="#fbbf24"/>
+  <rect x="106" y="223" width="28" height="48" rx="6" fill="#7c3aed"/>
+  <circle cx="195" cy="185" r="28" fill="#f97316"/>
+  <rect x="181" y="213" width="28" height="48" rx="6" fill="#dc2626"/>
+  <circle cx="270" cy="195" r="28" fill="#c084fc"/>
+  <rect x="256" y="223" width="28" height="48" rx="6" fill="#2563eb"/>
+  <circle cx="345" cy="183" r="28" fill="#34d399"/>
+  <rect x="331" y="211" width="28" height="48" rx="6" fill="#059669"/>
+  <!-- Row of students (right side) -->
+  <circle cx="855" cy="195" r="28" fill="#fbbf24"/>
+  <rect x="841" y="223" width="28" height="48" rx="6" fill="#4338ca"/>
+  <circle cx="930" cy="185" r="28" fill="#fb923c"/>
+  <rect x="916" y="213" width="28" height="48" rx="6" fill="#be185d"/>
+  <circle cx="1005" cy="195" r="28" fill="#86efac"/>
+  <rect x="991" y="223" width="28" height="48" rx="6" fill="#047857"/>
+  <circle cx="1080" cy="183" r="28" fill="#c4b5fd"/>
+  <rect x="1066" y="211" width="28" height="48" rx="6" fill="#6d28d9"/>
+  <!-- Arms linked between students (left) -->
+  <line x1="120" y1="225" x2="195" y2="220" stroke="rgba(255,255,255,0.4)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="195" y1="220" x2="270" y2="225" stroke="rgba(255,255,255,0.4)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="270" y1="225" x2="345" y2="215" stroke="rgba(255,255,255,0.4)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Arms linked between students (right) -->
+  <line x1="855" y1="225" x2="930" y2="220" stroke="rgba(255,255,255,0.4)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="930" y1="220" x2="1005" y2="225" stroke="rgba(255,255,255,0.4)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="1005" y1="225" x2="1080" y2="215" stroke="rgba(255,255,255,0.4)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Center scroll/decalogo -->
+  <rect x="430" y="60" width="340" height="230" rx="16" fill="rgba(255,255,255,0.12)"/>
+  <rect x="440" y="70" width="320" height="210" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <!-- Roman numeral decorations -->
+  <text x="600" y="115" font-family="Georgia,serif" font-size="18" fill="#fbbf24" text-anchor="middle" opacity="0.9">DECÁLOGO ESCOLAR</text>
+  <line x1="460" y1="122" x2="740" y2="122" stroke="#fbbf24" stroke-width="1.5" opacity="0.5"/>
+  <text x="600" y="150" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.8)" text-anchor="middle">I · II · III · IV · V</text>
+  <text x="600" y="175" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.8)" text-anchor="middle">VI · VII · VIII · IX · X</text>
+  <text x="600" y="210" font-family="Georgia,serif" font-size="22" fill="white" text-anchor="middle" font-weight="bold">Por la Identidad</text>
+  <text x="600" y="240" font-family="Georgia,serif" font-size="22" fill="#fbbf24" text-anchor="middle" font-weight="bold">y la Pertenencia</text>
+  <text x="600" y="270" font-family="Arial,sans-serif" font-size="13" fill="rgba(255,255,255,0.7)" text-anchor="middle" font-style="italic">«Sembramos raíces para dar alas al futuro»</text>
+  <!-- Bottom wave -->
+  <path d="M0 310 Q300 280 600 300 Q900 320 1200 290 L1200 350 L0 350 Z" fill="rgba(0,0,0,0.2)"/>
+</svg>

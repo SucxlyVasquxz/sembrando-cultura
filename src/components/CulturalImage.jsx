@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 
 export default function CulturalImage({
   src,
@@ -6,11 +6,22 @@ export default function CulturalImage({
   caption,
   tag,
   aspectRatio = '16/9',
+  objectPosition = 'center 25%',
   className = '',
   loading = 'lazy'
 }) {
   const [hasError, setHasError] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
+  const imgRef = useRef(null);
+
+  useEffect(() => {
+    setHasError(false);
+    if (imgRef.current && imgRef.current.complete && imgRef.current.naturalWidth > 0) {
+      setIsLoaded(true);
+    } else {
+      setIsLoaded(false);
+    }
+  }, [src]);
 
   return (
     <figure className={`cultural-image-figure ${className}`}>
@@ -22,9 +33,13 @@ export default function CulturalImage({
           <>
             {!isLoaded && <div className="cultural-image-skeleton" />}
             <img
+              ref={imgRef}
               src={src}
               alt={alt || caption || 'Fotografía de identidad cultural escolar'}
               loading={loading}
+              decoding="async"
+              fetchPriority={loading === 'eager' ? 'high' : 'auto'}
+              style={{ objectPosition }}
               onLoad={() => setIsLoaded(true)}
               onError={() => setHasError(true)}
               className={`cultural-image-element ${isLoaded ? 'loaded' : ''}`}

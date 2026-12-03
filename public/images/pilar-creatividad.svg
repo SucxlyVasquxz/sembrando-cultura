@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="700" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3c7"/>
+      <stop offset="100%" style="stop-color:#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="500" fill="url(#bg)"/>
+  <!-- Textile/weaving pattern background -->
+  <g opacity="0.15">
+    <rect x="0" y="0" width="40" height="40" fill="#dc2626"/>
+    <rect x="40" y="0" width="40" height="40" fill="#f59e0b"/>
+    <rect x="80" y="0" width="40" height="40" fill="#059669"/>
+    <rect x="120" y="0" width="40" height="40" fill="#7c3aed"/>
+    <rect x="160" y="0" width="40" height="40" fill="#dc2626"/>
+    <rect x="200" y="0" width="40" height="40" fill="#f59e0b"/>
+    <rect x="240" y="0" width="40" height="40" fill="#059669"/>
+    <rect x="280" y="0" width="40" height="40" fill="#7c3aed"/>
+    <rect x="320" y="0" width="40" height="40" fill="#dc2626"/>
+    <rect x="360" y="0" width="40" height="40" fill="#f59e0b"/>
+    <rect x="400" y="0" width="40" height="40" fill="#059669"/>
+    <rect x="440" y="0" width="40" height="40" fill="#7c3aed"/>
+    <rect x="480" y="0" width="40" height="40" fill="#dc2626"/>
+    <rect x="520" y="0" width="40" height="40" fill="#f59e0b"/>
+    <rect x="560" y="0" width="40" height="40" fill="#059669"/>
+    <rect x="600" y="0" width="40" height="40" fill="#7c3aed"/>
+    <rect x="640" y="0" width="40" height="40" fill="#dc2626"/>
+    <rect x="0" y="40" width="40" height="40" fill="#f59e0b"/>
+    <rect x="40" y="40" width="40" height="40" fill="#dc2626"/>
+    <rect x="80" y="40" width="40" height="40" fill="#7c3aed"/>
+    <rect x="120" y="40" width="40" height="40" fill="#059669"/>
+  </g>
+  <!-- Central canvas/artwork -->
+  <rect x="200" y="100" width="300" height="260" rx="12" fill="white" stroke="#d97706" stroke-width="4"/>
+  <!-- Artwork inside: abstract cultural painting -->
+  <circle cx="350" cy="175" r="55" fill="#f59e0b" opacity="0.7"/>
+  <path d="M270 220 Q310 160 350 230 Q390 160 430 220 Q400 280 350 260 Q300 280 270 220" fill="#059669" opacity="0.75"/>
+  <path d="M295 185 Q350 155 405 185 Q390 230 350 215 Q310 230 295 185" fill="#dc2626" opacity="0.6"/>
+  <circle cx="350" cy="195" r="20" fill="#fbbf24" opacity="0.9"/>
+  <!-- Border decoration on canvas -->
+  <rect x="200" y="100" width="300" height="20" rx="12" fill="#d97706"/>
+  <rect x="200" y="340" width="300" height="20" rx="12" fill="#d97706"/>
+  <!-- Brush/artist tools -->
+  <line x1="175" y1="140" x2="210" y2="200" stroke="#92400e" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="171" cy="135" rx="12" ry="8" fill="#dc2626" transform="rotate(-45 171 135)"/>
+  <line x1="525" y1="150" x2="492" y2="210" stroke="#92400e" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="529" cy="145" rx="12" ry="8" fill="#2563eb" transform="rotate(45 529 145)"/>
+  <!-- Artist student figure -->
+  <circle cx="350" cy="420" r="30" fill="#f97316"/>
+  <rect x="333" y="450" width="34" height="30" rx="6" fill="#7c3aed"/>
+  <!-- Arms raised holding brushes -->
+  <line x1="333" y1="465" x2="295" y2="440" stroke="#7c3aed" stroke-width="10" stroke-linecap="round"/>
+  <line x1="367" y1="465" x2="405" y2="440" stroke="#7c3aed" stroke-width="10" stroke-linecap="round"/>
+  <!-- Paint palette -->
+  <ellipse cx="290" cy="440" rx="22" ry="15" fill="#f3f4f6" stroke="#d1d5db" stroke-width="2"/>
+  <circle cx="282" cy="438" r="5" fill="#dc2626"/>
+  <circle cx="292" cy="432" r="5" fill="#f59e0b"/>
+  <circle cx="302" cy="438" r="5" fill="#059669"/>
+  <circle cx="287" cy="446" r="5" fill="#2563eb"/>
+  <!-- Label -->
+  <text x="350" y="492" font-family="Georgia,serif" font-size="17" fill="#78350f" text-anchor="middle" font-weight="bold">Creatividad Ancestral Reinventada</text>
+</svg>

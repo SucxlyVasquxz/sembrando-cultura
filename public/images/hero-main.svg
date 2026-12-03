@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#064e3b"/>
+      <stop offset="60%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#92400e"/>
+      <stop offset="100%" style="stop-color:#78350f"/>
+    </linearGradient>
+  </defs>
+  <!-- Background sky -->
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="1050" cy="120" r="80" fill="#fbbf24" opacity="0.85"/>
+  <circle cx="1050" cy="120" r="60" fill="#f59e0b"/>
+  <!-- Sun rays -->
+  <g stroke="#fbbf24" stroke-width="4" opacity="0.6">
+    <line x1="1050" y1="20" x2="1050" y2="5"/>
+    <line x1="1050" y1="220" x2="1050" y2="235"/>
+    <line x1="950" y1="120" x2="935" y2="120"/>
+    <line x1="1150" y1="120" x2="1165" y2="120"/>
+    <line x1="979" y1="49" x2="969" y2="39"/>
+    <line x1="1121" y1="191" x2="1131" y2="201"/>
+    <line x1="979" y1="191" x2="969" y2="201"/>
+    <line x1="1121" y1="49" x2="1131" y2="39"/>
+  </g>
+  <!-- Ground -->
+  <ellipse cx="600" cy="560" rx="700" ry="80" fill="#92400e" opacity="0.6"/>
+  <!-- Big central tree trunk -->
+  <rect x="570" y="320" width="60" height="200" rx="10" fill="#78350f"/>
+  <!-- Tree roots spreading -->
+  <path d="M600 520 Q520 540 450 560" stroke="#78350f" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M600 520 Q680 540 750 560" stroke="#78350f" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M600 520 Q590 550 570 575" stroke="#78350f" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M600 520 Q610 550 630 575" stroke="#78350f" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Tree canopy - multiple overlapping circles -->
+  <circle cx="600" cy="260" r="120" fill="#059669" opacity="0.95"/>
+  <circle cx="520" cy="300" r="90" fill="#10b981" opacity="0.9"/>
+  <circle cx="680" cy="300" r="90" fill="#047857" opacity="0.9"/>
+  <circle cx="600" cy="200" r="80" fill="#34d399" opacity="0.85"/>
+  <circle cx="550" cy="240" r="60" fill="#059669" opacity="0.7"/>
+  <circle cx="650" cy="240" r="60" fill="#065f46" opacity="0.7"/>
+  <!-- Fruits/flowers on tree -->
+  <circle cx="580" cy="220" r="10" fill="#f59e0b"/>
+  <circle cx="630" cy="230" r="10" fill="#ef4444"/>
+  <circle cx="600" cy="260" r="8" fill="#fbbf24"/>
+  <circle cx="540" cy="280" r="10" fill="#f59e0b"/>
+  <circle cx="660" cy="275" r="10" fill="#ec4899"/>
+  <!-- Small trees left -->
+  <rect x="180" y="420" width="20" height="100" rx="5" fill="#78350f"/>
+  <circle cx="190" cy="400" r="45" fill="#047857"/>
+  <circle cx="170" cy="420" r="30" fill="#059669"/>
+  <circle cx="210" cy="415" r="30" fill="#065f46"/>
+  <!-- Small trees right -->
+  <rect x="980" y="430" width="20" height="90" rx="5" fill="#78350f"/>
+  <circle cx="990" cy="410" r="40" fill="#047857"/>
+  <circle cx="970" cy="428" r="28" fill="#059669"/>
+  <!-- People silhouettes under tree -->
+  <!-- Person 1 (child) -->
+  <circle cx="510" cy="490" r="16" fill="#fbbf24"/>
+  <rect x="502" y="506" width="16" height="30" rx="4" fill="#6d28d9"/>
+  <!-- Person 2 (adult with arms open) -->
+  <circle cx="600" cy="478" r="20" fill="#f97316"/>
+  <rect x="590" y="498" width="20" height="40" rx="4" fill="#b45309"/>
+  <line x1="590" y1="510" x2="560" y2="525" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+  <line x1="610" y1="510" x2="640" y2="525" stroke="#b45309" stroke-width="8" stroke-linecap="round"/>
+  <!-- Person 3 (elder) -->
+  <circle cx="690" cy="488" r="17" fill="#c084fc"/>
+  <rect x="681" y="505" width="17" height="35" rx="4" fill="#7c3aed"/>
+  <!-- Stars/sparkles -->
+  <text x="150" y="200" font-size="30" fill="#fbbf24" opacity="0.8">✦</text>
+  <text x="300" y="150" font-size="20" fill="#34d399" opacity="0.7">✦</text>
+  <text x="900" y="180" font-size="25" fill="#fbbf24" opacity="0.7">✦</text>
+  <!-- Title text background -->
+  <rect x="100" y="130" width="480" height="180" rx="20" fill="rgba(0,0,0,0.25)"/>
+  <!-- Title -->
+  <text x="340" y="195" font-family="Georgia, serif" font-size="52" font-weight="900" fill="white" text-anchor="middle" letter-spacing="-1">Sembrando</text>
+  <text x="340" y="255" font-family="Georgia, serif" font-size="40" font-weight="700" fill="#fbbf24" text-anchor="middle">Identidad</text>
+  <text x="340" y="295" font-family="Arial, sans-serif" font-size="17" fill="#a7f3d0" text-anchor="middle" letter-spacing="2">CULTURA · RAÍCES · PERTENENCIA</text>
+</svg>

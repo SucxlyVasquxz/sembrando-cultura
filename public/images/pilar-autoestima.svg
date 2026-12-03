@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="700" height="500">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" style="stop-color:#d1fae5"/>
+      <stop offset="100%" style="stop-color:#a7f3d0"/>
+    </radialGradient>
+  </defs>
+  <rect width="700" height="500" fill="url(#bg)"/>
+  <!-- Mirror frame -->
+  <ellipse cx="350" cy="230" rx="130" ry="155" fill="#f9fafb" stroke="#059669" stroke-width="8"/>
+  <ellipse cx="350" cy="230" rx="118" ry="143" fill="#ecfdf5" stroke="#34d399" stroke-width="3"/>
+  <!-- Mirror stand -->
+  <rect x="330" y="385" width="40" height="50" rx="6" fill="#059669"/>
+  <ellipse cx="350" cy="435" rx="60" ry="12" fill="#047857" opacity="0.5"/>
+  <!-- Reflection: confident student -->
+  <circle cx="350" cy="175" r="40" fill="#fbbf24"/>
+  <!-- Happy face -->
+  <circle cx="337" cy="168" r="6" fill="#92400e"/>
+  <circle cx="363" cy="168" r="6" fill="#92400e"/>
+  <path d="M335 185 Q350 198 365 185" stroke="#92400e" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Traditional garment reflection -->
+  <path d="M318 215 Q350 255 382 215 L390 320 L310 320 Z" fill="#7c3aed" opacity="0.8"/>
+  <path d="M320 240 Q350 230 380 240" stroke="#f59e0b" stroke-width="3" fill="none"/>
+  <!-- Stars/sparkles around mirror -->
+  <circle cx="220" cy="150" r="8" fill="#f59e0b" opacity="0.9"/>
+  <circle cx="480" cy="140" r="6" fill="#34d399" opacity="0.9"/>
+  <circle cx="200" cy="300" r="5" fill="#c084fc" opacity="0.8"/>
+  <circle cx="490" cy="310" r="8" fill="#f59e0b" opacity="0.8"/>
+  <text x="225" y="155" font-family="Arial,sans-serif" font-size="16" fill="#f59e0b">✦</text>
+  <text x="475" y="145" font-family="Arial,sans-serif" font-size="14" fill="#34d399">✦</text>
+  <!-- Hearts floating -->
+  <path d="M165 230 Q168 220 175 225 Q182 220 182 230 Q179 240 172 248 Q165 240 165 230" fill="#ef4444" opacity="0.7"/>
+  <path d="M510 220 Q513 210 520 215 Q527 210 527 220 Q524 230 517 238 Q510 230 510 220" fill="#ec4899" opacity="0.7"/>
+  <!-- Label -->
+  <rect x="150" y="430" width="400" height="45" rx="12" fill="#059669" opacity="0.15"/>
+  <text x="350" y="456" font-family="Georgia,serif" font-size="17" fill="#065f46" text-anchor="middle" font-weight="bold">Autoestima · Seguridad · Identidad</text>
+</svg>

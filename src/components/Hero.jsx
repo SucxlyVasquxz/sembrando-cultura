@@ -2,10 +2,14 @@ import React from 'react';
 import { culturalData } from '../data/culturalData';
 import CulturalImage from './CulturalImage';
 
-export default function Hero({ setActiveFilter }) {
-  const scrollTo = (id) => {
-    const el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
+export default function Hero({ navigateTo }) {
+  const goTo = (id) => {
+    if (navigateTo) {
+      navigateTo(id);
+    } else {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
   };
 
   return (
@@ -31,10 +35,7 @@ export default function Hero({ setActiveFilter }) {
         <button 
           type="button" 
           className="btn btn-primary"
-          onClick={() => {
-            setActiveFilter('alumnos');
-            scrollTo('alumnos');
-          }}
+          onClick={() => goTo('alumnos')}
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="btn-icon">
             <path d="M12 14l9-5-9-5-9 5 9 5z" />
@@ -46,10 +47,7 @@ export default function Hero({ setActiveFilter }) {
         <button 
           type="button" 
           className="btn btn-secondary"
-          onClick={() => {
-            setActiveFilter('profesores');
-            scrollTo('profesores');
-          }}
+          onClick={() => goTo('profesores')}
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="btn-icon">
             <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
@@ -61,7 +59,7 @@ export default function Hero({ setActiveFilter }) {
         <button 
           type="button" 
           className="btn btn-outline"
-          onClick={() => scrollTo('test')}
+          onClick={() => goTo('test')}
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="btn-icon">
             <circle cx="12" cy="12" r="10" />
